@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell fade-in">
+    <aside class="history-panel fade-in" id="historyPanel">
+      <div class="history-header">
+        <h2>History</h2>
+        <button class="ghost-button" id="clearHistory">Clear</button>
+      </div>
+      <p class="history-note">Previous calculations are saved automatically.</p>
+      <ul class="history-list" id="historyList"></ul>
+    </aside>
+
+    <main class="calculator-card fade-in">
+      <header class="calculator-header">
+        <div>
+          <p class="calculator-title">Smart Calculator</p>
+          <p class="calculator-subtitle">Glassmorphism UI with history and themes</p>
+        </div>
+        <div class="toolbar">
+          <button class="icon-button" id="historyToggle" title="Show history">History</button>
+          <button class="icon-button" id="themeToggle" title="Toggle dark/light">Theme</button>
+        </div>
+      </header>
+
+      <section class="theme-switcher">
+        <span>Accent:</span>
+        <div class="color-pills" id="colorSwitcher">
+          <button class="color-pill" data-color="blue" title="Blue"></button>
+          <button class="color-pill" data-color="purple" title="Purple"></button>
+          <button class="color-pill" data-color="green" title="Green"></button>
+          <button class="color-pill" data-color="orange" title="Orange"></button>
+          <button class="color-pill" data-color="red" title="Red"></button>
+        </div>
+      </section>
+
+      <section class="display-panel">
+        <div class="expression" id="expressionDisplay">0</div>
+        <div class="result" id="resultDisplay">0</div>
+      </section>
+
+      <section class="button-grid" id="buttonGrid">
+        <button type="button" class="action-button clear" data-action="clear">C</button>
+        <button type="button" class="action-button backspace" data-action="backspace">⌫</button>
+        <button type="button" class="action-button percent" data-action="percent">%</button>
+        <button type="button" class="operator" data-action="divide">÷</button>
+
+        <button type="button" class="number" data-value="7">7</button>
+        <button type="button" class="number" data-value="8">8</button>
+        <button type="button" class="number" data-value="9">9</button>
+        <button type="button" class="operator" data-action="multiply">×</button>
+
+        <button type="button" class="number" data-value="4">4</button>
+        <button type="button" class="number" data-value="5">5</button>
+        <button type="button" class="number" data-value="6">6</button>
+        <button type="button" class="operator" data-action="subtract">−</button>
+
+        <button type="button" class="number" data-value="1">1</button>
+        <button type="button" class="number" data-value="2">2</button>
+        <button type="button" class="number" data-value="3">3</button>
+        <button type="button" class="operator" data-action="add">+</button>
+
+        <button type="button" class="number zero" data-value="0">0</button>
+        <button type="button" class="decimal" data-action="decimal">.</button>
+        <button type="button" class="equal" data-action="equals">=</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
